@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-03T18:42:55Z",
+  "updated": "2026-12-03T18:48:02Z",
   "updates": [
     {
       "id": "summit-firearms-retail-ordinance-tabled-2026-12-03",
@@ -12,7 +12,7 @@
       "date": "2026-12-03",
       "sourceTitle": "Summit Tables Anti-Gun Ordinance! — ANJRPC",
       "sourceURL": "https://www.anjrpc.org/page/SummitTablesAntiGunOrdinance",
-      "isImportant": false
+      "isImportant": true
     },
     {
       "id": "gun-for-hire-sling-it-live-2026-11-12",
