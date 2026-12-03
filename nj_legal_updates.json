@@ -1,7 +1,19 @@
 {
   "version": 2,
-  "updated": "2026-12-03T18:58:34Z",
+  "updated": "2026-12-03T19:04:48Z",
   "updates": [
+    {
+      "id": "nj-carry-permit-fee-tracker-update-2026-12-03",
+      "type": "community",
+      "title": "NJ Carry-Permit Fee Tracker Updated",
+      "summary": "We updated eight municipal records in the New Jersey Carry-Permit Fee Tracker. The directory covers all 564 municipalities. It now includes policy evidence for 27: seven backed by official records and 20 marked as reported. A listing does not mean a refund is available.\n\nUse the tracker to find your town, see what the sources say, and confirm current eligibility, amounts, and procedures directly with the municipality.",
+      "category": "Community News",
+      "status": "Eight municipal records updated",
+      "date": "2026-12-03",
+      "sourceTitle": "NJ Municipal Carry-Permit Fee Tracker",
+      "sourceURL": "https://mignonelabs.com/nj-carry-permit-fee-refunds/",
+      "isImportant": false
+    },
     {
       "id": "supreme-court-ar15-oral-arguments-2026-12-02",
       "type": "legal",
