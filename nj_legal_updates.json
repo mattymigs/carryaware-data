@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-03T18:55:48Z",
+  "updated": "2026-12-03T18:58:34Z",
   "updates": [
     {
       "id": "supreme-court-ar15-oral-arguments-2026-12-02",
@@ -10,8 +10,8 @@
       "category": "Second Amendment / Legal Update",
       "status": "Oral arguments heard; no ruling",
       "date": "2026-12-03",
-      "sourceTitle": "U.S. Supreme Court oral argument transcript",
-      "sourceURL": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf",
+      "sourceTitle": "U.S. Supreme Court docket for the consolidated cases",
+      "sourceURL": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html",
       "isImportant": true
     },
     {
