@@ -1,7 +1,19 @@
 {
   "version": 2,
-  "updated": "2026-12-03T18:48:02Z",
+  "updated": "2026-12-03T18:55:48Z",
   "updates": [
+    {
+      "id": "supreme-court-ar15-oral-arguments-2026-12-02",
+      "type": "legal",
+      "title": "2A Update: Supreme Court Hears AR-15 Ban Cases",
+      "summary": "On December 2, the U.S. Supreme Court heard arguments in Viramontes v. Cook County and Grant v. Higgins, challenges to restrictions on AR-15-style and similar semiautomatic rifles in Cook County, Illinois, and Connecticut. The Court has not issued a decision.\n\nWhat this means for New Jersey: The hearing did not change New Jersey law. The Third Circuit’s ruling in the separate New Jersey firearms and magazine case is still on hold. New Jersey’s petition is listed for the Supreme Court’s December 11 conference. That is not a ruling date.\n\nNew Jersey case docket: https://www.supremecourt.gov/docket/docketfiles/html/public/26-452.html",
+      "category": "Second Amendment / Legal Update",
+      "status": "Oral arguments heard; no ruling",
+      "date": "2026-12-03",
+      "sourceTitle": "U.S. Supreme Court oral argument transcript",
+      "sourceURL": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf",
+      "isImportant": true
+    },
     {
       "id": "summit-firearms-retail-ordinance-tabled-2026-12-03",
       "type": "legal",
