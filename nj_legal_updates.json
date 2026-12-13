@@ -1,7 +1,19 @@
 {
   "version": 2,
-  "updated": "2026-12-05T18:48:14Z",
+  "updated": "2026-12-13T23:44:34Z",
   "updates": [
+    {
+      "id": "nj-carry-permit-fee-tracker-update-2026-12-13",
+      "type": "community",
+      "title": "NJ Carry-Permit Fee Tracker Updated",
+      "summary": "We checked 15 municipal records against town documents and reporting. Lower Alloways Creek is now listed with its confirmed $150 municipal refund. Point Pleasant Beach, separate from Point Pleasant Borough, approved temporary $150 reimbursement through the end of 2026. The borough minutes don’t specify the filing cutoff or refund procedure, so check with the borough before relying on it.\n\nThe tracker now has policy evidence for 30 municipalities: 20 with official documentation for the relief terms and 10 marked as reported or still missing final details. Absecon is reported approved, but its final 2027 terms aren’t confirmed. A listing doesn’t mean a refund is currently available. Check your town’s entry for the source and confirm current eligibility locally.",
+      "category": "Community News",
+      "status": "15 municipal records updated",
+      "date": "2026-12-13",
+      "sourceTitle": "NJ Municipal Carry-Permit Fee Tracker",
+      "sourceURL": "https://mignonelabs.com/nj-carry-permit-fee-refunds/",
+      "isImportant": false
+    },
     {
       "id": "nj-carry-permit-fee-tracker-update-2026-12-03",
       "type": "community",
